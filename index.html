@@ -14,80 +14,258 @@
             <h2 class="logo">OpenStart</h2>
 
             <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
                 <li><a href="#learn-git">Learn Git</a></li>
                 <li><a href="#what-if">What If?</a></li>
-                <li><a href="#quick-challenge">Quick Challenge</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section class="hero">
+
+        <section class="hero" id="home">
             <div class="hero-content">
                 <p class="tagline">YOUR OPEN SOURCE JOURNEY STARTS HERE</p>
 
-                <h1>New to Git and GitHub?<br>
+                <h1>
+                    New to Git and GitHub?<br>
                     <span>Let's make it simple.</span>
                 </h1>
 
                 <p class="hero-description">
                     Getting started with open source can feel confusing at first.
-                    OpenStart helps you understand Git, learn through real-life
-                    situations and test what you've learned along the way.
+                    OpenStart helps you understand Git and learn how to handle
+                    real-life development situations.
                 </p>
 
                 <a href="#learn-git" class="start-button">Get Started →</a>
             </div>
         </section>
 
-        <section class="features" id="features">
+        <section class="features">
 
             <div class="section-heading">
                 <p class="tagline">LEARN AT YOUR OWN PACE</p>
                 <h2>Explore OpenStart</h2>
-                <p>Three simple ways to get comfortable with open source.</p>
+                <p>Two simple ways to get comfortable with open source.</p>
             </div>
 
             <div class="feature-container">
 
-                <div class="feature-card" id="learn-git">
+                <div class="feature-card">
                     <div class="feature-icon">📚</div>
                     <h3>Learn Git</h3>
                     <p>
-                        Confused about Git commands?
-                        Learn important concepts with simple explanations
-                        and practical examples.
+                        Understand Git concepts and important commands
+                        through simple explanations.
                     </p>
                     <a href="#learn-git" class="feature-link">
                         Start Learning →
                     </a>
                 </div>
 
-                <div class="feature-card" id="what-if">
+                <div class="feature-card">
                     <div class="feature-icon">💡</div>
                     <h3>What If?</h3>
                     <p>
-                        What happens if you push to the wrong branch?
-                        Explore real-life situations and learn how to handle them.
+                        Explore real-life Git situations, make decisions
+                        and understand their consequences.
                     </p>
                     <a href="#what-if" class="feature-link">
                         Explore Scenarios →
                     </a>
                 </div>
 
-                <div class="feature-card" id="quick-challenge">
-                    <div class="feature-icon">🎯</div>
-                    <h3>Quick Challenge</h3>
-                    <p>
-                        Think you've understood the basics?
-                        Try a few questions and check how much you've learned.
+            </div>
+        </section>
+
+        <section class="learn-git" id="learn-git">
+
+            <div class="section-heading">
+                <p class="tagline">START WITH THE BASICS</p>
+                <h2>Learn Git</h2>
+                <p>
+                    Explore beginner-friendly topics to understand
+                    Git and GitHub.
+                </p>
+            </div>
+
+            <div class="learning-topics">
+
+                <details>
+                    <summary>What is Git?</summary>
+                    <div class="topic-content">
+                        <p>
+                            Git is a free and open-source distributed
+                            version control system. It helps developers
+                            track changes, manage code and collaborate
+                            with others.
+                        </p>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Setting Up Git</summary>
+                    <div class="topic-content">
+                        <p>
+                            After installing Git, configure it with
+                            your name and email address.
+                        </p>
+
+                        <pre><code>git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"</code></pre>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Basic Git Commands</summary>
+                    <div class="topic-content">
+                        <ul>
+                            <li><code>git init</code> - Initialize a repository.</li>
+                            <li><code>git add .</code> - Add changes to staging.</li>
+                            <li><code>git commit -m "message"</code> - Save changes.</li>
+                            <li><code>git push</code> - Upload commits.</li>
+                            <li><code>git pull</code> - Get remote changes.</li>
+                            <li><code>git status</code> - Check repository status.</li>
+                        </ul>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Branching</summary>
+                    <div class="topic-content">
+                        <p>
+                            Branches allow developers to work on different
+                            features without directly affecting the main branch.
+                        </p>
+
+                        <pre><code>git branch feature
+git switch feature
+git branch</code></pre>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Merging</summary>
+                    <div class="topic-content">
+                        <p>
+                            Merging combines changes from one branch
+                            into another branch.
+                        </p>
+
+                        <pre><code>git switch main
+git merge feature</code></pre>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Collaboration</summary>
+                    <div class="topic-content">
+                        <p>
+                            Developers collaborate using remote repositories
+                            hosted on platforms such as GitHub.
+                        </p>
+
+                        <ul>
+                            <li><code>git push origin branch-name</code> - Push changes.</li>
+                            <li><code>git pull origin branch-name</code> - Get updates.</li>
+                            <li><code>git clone repository-url</code> - Copy a repository.</li>
+                        </ul>
+                    </div>
+                </details>
+
+                <details>
+                    <summary>Your First Open-Source Contribution</summary>
+                    <div class="topic-content">
+                        <ol>
+                            <li>Find an open-source project.</li>
+                            <li>Fork the repository.</li>
+                            <li>Clone your forked repository.</li>
+                            <li>Create a new branch.</li>
+                            <li>Make useful changes.</li>
+                            <li>Commit and push your changes.</li>
+                            <li>Create a Pull Request.</li>
+                        </ol>
+                    </div>
+                </details>
+
+            </div>
+        </section>
+
+        <section class="what-if-section" id="what-if">
+
+            <div class="section-heading">
+                <p class="tagline">THINK • DECIDE • LEARN</p>
+                <h2>What If?</h2>
+                <p>
+                    Real-life Git situations can be confusing.
+                    Choose a category, solve situations and discover
+                    how to handle common mistakes.
+                </p>
+            </div>
+
+            <div class="category-container">
+
+                <button class="category-card active" data-category="fork">
+                    <span>🍴</span>
+                    <h3>Fork & Clone</h3>
+                    <p>Understand repositories and copying projects.</p>
+                </button>
+
+                <button class="category-card" data-category="branch">
+                    <span>🌿</span>
+                    <h3>Branching</h3>
+                    <p>Learn how to work with different branches.</p>
+                </button>
+
+                <button class="category-card" data-category="commit">
+                    <span>💾</span>
+                    <h3>Commits</h3>
+                    <p>Handle mistakes while saving your changes.</p>
+                </button>
+
+                <button class="category-card" data-category="pr">
+                    <span>🔄</span>
+                    <h3>Pull Requests</h3>
+                    <p>Understand collaboration and code reviews.</p>
+                </button>
+
+                <button class="category-card" data-category="merge">
+                    <span>⚡</span>
+                    <h3>Merge Conflicts</h3>
+                    <p>Learn to handle conflicting changes.</p>
+                </button>
+
+            </div>
+
+            <div class="scenario-area" id="scenario-area">
+
+                <div class="scenario-card">
+
+                    <div class="scenario-top">
+                        <span id="category-name">Fork & Clone</span>
+                        <span id="scenario-progress">Situation 1 of 2</span>
+                    </div>
+
+                    <h3 id="scenario-question"></h3>
+
+                    <p class="scenario-instruction">
+                        What would you do in this situation?
                     </p>
-                    <a href="#quick-challenge" class="feature-link">
-                        Take the Challenge →
-                    </a>
+
+                    <div class="scenario-options" id="scenario-options"></div>
+
+                    <div class="scenario-feedback" id="scenario-feedback"
+                         aria-live="polite"></div>
+
+                    <button class="scenario-button" id="next-scenario" disabled>
+                        Next Situation →
+                    </button>
+
                 </div>
 
             </div>
+
         </section>
 
     </main>
@@ -95,6 +273,8 @@
     <footer>
         <p>Made for beginners, one step at a time. © 2026 OpenStart</p>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>

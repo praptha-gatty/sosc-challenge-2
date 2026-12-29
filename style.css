@@ -75,7 +75,6 @@ header {
     font-size: 45px;
     line-height: 1.3;
     margin-bottom: 20px;
-    color: #252b42;
 }
 
 .hero h1 span {
@@ -127,8 +126,10 @@ header {
 
 .feature-container {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 25px;
+    max-width: 800px;
+    margin: auto;
 }
 
 .feature-card {
@@ -152,7 +153,6 @@ header {
 .feature-card h3 {
     font-size: 21px;
     margin-bottom: 12px;
-    color: #292e48;
 }
 
 .feature-card p {
@@ -172,12 +172,298 @@ header {
     text-decoration: underline;
 }
 
+.learn-git {
+    max-width: 1000px;
+    margin: 30px auto 75px;
+    padding: 65px 25px;
+}
+
+.learn-git .section-heading {
+    max-width: 750px;
+    margin: 0 auto 35px;
+}
+
+.learn-git .section-heading p:last-child {
+    color: #73798c;
+}
+
+.learning-topics {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.learning-topics details {
+    background-color: white;
+    border: 1px solid #e5e3ff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.learning-topics details:hover {
+    border-color: #5146d8;
+}
+
+.learning-topics summary {
+    padding: 20px 24px;
+    cursor: pointer;
+    font-size: 17px;
+    font-weight: bold;
+    color: #5146d8;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.learning-topics summary::-webkit-details-marker {
+    display: none;
+}
+
+.learning-topics summary::after {
+    content: "+";
+    font-size: 24px;
+}
+
+.learning-topics details[open] summary::after {
+    content: "−";
+}
+
+.topic-content {
+    padding: 0 24px 22px;
+    color: #626981;
+    font-size: 15px;
+}
+
+.topic-content p {
+    margin-bottom: 15px;
+}
+
+.topic-content ul,
+.topic-content ol {
+    padding-left: 22px;
+}
+
+.topic-content li {
+    margin-bottom: 10px;
+}
+
+.topic-content code {
+    background-color: #eeedff;
+    color: #5146d8;
+    padding: 3px 7px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.topic-content pre {
+    background-color: #252b42;
+    color: white;
+    padding: 18px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin-top: 15px;
+}
+
+.topic-content pre code {
+    background: none;
+    color: white;
+    padding: 0;
+    line-height: 1.8;
+}
+
+.what-if-section {
+    max-width: 1100px;
+    margin: 30px auto 75px;
+    padding: 65px 25px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-bottom: 40px;
+}
+
+.category-card {
+    background: white;
+    border: 2px solid transparent;
+    padding: 22px 15px;
+    border-radius: 12px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+    font-family: inherit;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    border-color: #b7b1f0;
+}
+
+.category-card.active {
+    border-color: #5146d8;
+    background: #f0efff;
+}
+
+.category-card span {
+    font-size: 30px;
+}
+
+.category-card h3 {
+    font-size: 15px;
+    color: #5146d8;
+    margin: 12px 0 8px;
+}
+
+.category-card p {
+    color: #73798c;
+    font-size: 12px;
+}
+
+.scenario-area {
+    scroll-margin-top: 25px;
+}
+
+.scenario-card {
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.scenario-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.scenario-top span:first-child {
+    color: #5146d8;
+    font-weight: bold;
+}
+
+.scenario-top span:last-child {
+    color: #73798c;
+    font-size: 14px;
+}
+
+.scenario-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.scenario-instruction {
+    color: #73798c;
+    margin-bottom: 22px;
+}
+
+.scenario-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.scenario-option {
+    background: #f5f4ff;
+    border: 1px solid #dedcff;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 15px;
+    color: #252b42;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.scenario-option:hover:not(:disabled) {
+    background: #e9e8ff;
+    border-color: #5146d8;
+}
+
+.scenario-option:disabled {
+    cursor: default;
+}
+
+.scenario-option.correct {
+    background: #e2f8e9;
+    border-color: #28a745;
+}
+
+.scenario-option.incorrect {
+    background: #ffe8e8;
+    border-color: #dc3545;
+}
+
+.scenario-feedback {
+    margin-top: 22px;
+    padding: 18px;
+    background: #f8f7ff;
+    border-radius: 8px;
+    color: #626981;
+    display: none;
+}
+
+.scenario-feedback.show {
+    display: block;
+}
+
+.scenario-feedback strong {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.scenario-feedback .solution {
+    margin-top: 12px;
+}
+
+.scenario-feedback code {
+    background: #eeedff;
+    color: #5146d8;
+    padding: 3px 6px;
+    border-radius: 4px;
+}
+
+.scenario-button {
+    margin-top: 25px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #5146d8;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.scenario-button:disabled {
+    background: #aaa5dc;
+    cursor: not-allowed;
+}
+
+.scenario-button:hover:not(:disabled) {
+    background: #3e35b5;
+}
+
 footer {
     background-color: #252b42;
     color: white;
     text-align: center;
     padding: 22px;
     font-size: 14px;
+}
+
+@media (max-width: 900px) {
+
+    .category-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
 }
 
 @media (max-width: 768px) {
@@ -212,4 +498,43 @@ footer {
     .section-heading h2 {
         font-size: 27px;
     }
+
+    .learn-git {
+        padding: 45px 20px;
+    }
+
+    .learning-topics summary {
+        font-size: 15px;
+        padding: 17px;
+    }
+
+    .topic-content {
+        padding: 0 17px 18px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .scenario-card {
+        padding: 22px;
+    }
+
+    .scenario-card h3 {
+        font-size: 19px;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+    .scenario-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
 }
